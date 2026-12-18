@@ -1,0 +1,18 @@
+name: App2027
+options:
+  bundleIdPrefix: com.app2027
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  PRODUCT_BUNDLE_IDENTIFIER: com.app2027.personal
+  SWIFT_VERSION: "5.9"
+targets:
+  App2027:
+    type: application
+    platform: iOS
+    sources:
+      - App2027
+    settings:
+      INFOPLIST_VALUES:
+        CFBundleDisplayName: "2027"
+        UILaunchScreen: {}
